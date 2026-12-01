@@ -29,8 +29,6 @@ nav .btn{padding:.7rem 1.3rem;font-size:.9rem}
 background:radial-gradient(900px 600px at 80% 30%,#E8590C4d,transparent 60%),radial-gradient(700px 500px at 10% 90%,#1b46c233,transparent 60%),var(--bg)}
 .hero:before{content:"";position:absolute;inset:0;opacity:.35;background:repeating-linear-gradient(115deg,transparent 0 22px,#ffffff08 22px 23px)}
 .hero-in{position:relative;display:grid;grid-template-columns:1.1fr .9fr;align-items:end;gap:1rem;padding-top:7rem}
-.hero--without-partners .hero-in{grid-template-columns:1fr}
-.hero--without-partners .photo{display:none}
 .hero-txt{padding-bottom:4rem;align-self:center}
 .hero h1{font:600 clamp(2.1rem,4.4vw,3.7rem)/1.08 "IBM Plex Sans",system-ui,sans-serif;letter-spacing:-.03em;margin-bottom:1.4rem}
 .hero p{color:#dcdaf5;font-size:1.15rem;max-width:520px;margin-bottom:2rem}
